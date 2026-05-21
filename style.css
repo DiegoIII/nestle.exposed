@@ -1,13 +1,13 @@
 :root {
-  --gold-dark:   #1a6b3a;   
-  --gold-main:   #2a8f50;   
-  --crimson:     #1a3f6b;   
-  --cream-light: #f0f7ff;   
-  --cream-warm:  #e8f4f0;   
-  --cream-dark:  #c8ddd6;   
-  --text-dark:   #0d1f0d;   
-  --text-mid:    #2a4a3a;   
-  --border:      #1a6b3a;   
+  --gold-dark:   #1a6b3a;
+  --gold-main:   #2a8f50;
+  --crimson:     #1a3f6b;
+  --cream-light: #f0f7ff;
+  --cream-warm:  #e8f4f0;
+  --cream-dark:  #c8ddd6;
+  --text-dark:   #0d1f0d;
+  --text-mid:    #2a4a3a;
+  --border:      #1a6b3a;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -288,6 +288,17 @@ a:hover { text-decoration: underline; color: var(--gold-dark); }
   letter-spacing: 1px;
 }
 .read-more:hover { color: var(--crimson); }
+
+.entry-source {
+  font-size: 10px;
+  font-style: italic;
+  color: var(--text-mid);
+  margin-top: 8px;
+  padding: 3px 8px;
+  border-left: 3px solid var(--gold-main);
+  background: var(--cream-light);
+  opacity: 0.85;
+}
 
 .blurbs-box .about-label {
   background: var(--gold-main);
