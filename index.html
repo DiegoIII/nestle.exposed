@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>nestle.exposed — un blog de activismo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="bg-pattern">
+  <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+    <defs>
+      <pattern id="lineas" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="8"  x2="40" y2="8"  stroke="#1a6b3a" stroke-width="0.4" opacity="0.35"/>
+        <line x1="0" y1="16" x2="40" y2="16" stroke="#1a6b3a" stroke-width="0.4" opacity="0.35"/>
+        <line x1="0" y1="24" x2="40" y2="24" stroke="#1a6b3a" stroke-width="0.4" opacity="0.35"/>
+        <line x1="0" y1="32" x2="40" y2="32" stroke="#1a6b3a" stroke-width="0.4" opacity="0.35"/>
+        <line x1="0" y1="40" x2="40" y2="40" stroke="#1a6b3a" stroke-width="0.4" opacity="0.35"/>
+        <circle cx="0"  cy="0"  r="1.2" fill="none" stroke="#1a3f6b" stroke-width="0.5" opacity="0.2"/>
+        <circle cx="40" cy="0"  r="1.2" fill="none" stroke="#1a3f6b" stroke-width="0.5" opacity="0.2"/>
+        <circle cx="0"  cy="40" r="1.2" fill="none" stroke="#1a3f6b" stroke-width="0.5" opacity="0.2"/>
+        <circle cx="40" cy="40" r="1.2" fill="none" stroke="#1a3f6b" stroke-width="0.5" opacity="0.2"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="#e8f4f0"/>
+    <rect width="100%" height="100%" fill="url(#lineas)"/>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="70%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#1a6b3a" stop-opacity="0.12"/>
+    </radialGradient>
+    <rect width="100%" height="100%" fill="url(#vig)"/>
+  </svg>
+</div>
+
+<div class="site-banner">
+  <svg class="banner-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 160" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%"   stop-color="#0a1f0a"/>
+        <stop offset="30%"  stop-color="#1a3f6b"/>
+        <stop offset="70%"  stop-color="#0d2a4a"/>
+        <stop offset="100%" stop-color="#0a1f0a"/>
+      </linearGradient>
+      <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <line x1="0" y1="0" x2="0" y2="6" stroke="#2a8f50" stroke-width="0.4" opacity="0.2"/>
+      </pattern>
+      <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%"   stop-color="#7ecfaa"/>
+        <stop offset="50%"  stop-color="#2a8f50"/>
+        <stop offset="100%" stop-color="#1a6b3a"/>
+      </linearGradient>
+      <filter id="textshadow" x="-5%" y="-5%" width="110%" height="130%">
+        <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/>
+      </filter>
+    </defs>
+    <rect width="1050" height="160" fill="url(#bannerGrad)"/>
+    <rect width="1050" height="160" fill="url(#hatch)"/>
+    <rect x="0" y="0"   width="1050" height="4"  fill="#2a8f50" opacity="0.9"/>
+    <rect x="0" y="156" width="1050" height="4"  fill="#2a8f50" opacity="0.9"/>
+    <rect x="0" y="6"   width="1050" height="1"  fill="#7ecfaa" opacity="0.4"/>
+    <rect x="0" y="153" width="1050" height="1"  fill="#7ecfaa" opacity="0.4"/>
+    <circle cx="100" cy="80" r="68" fill="none" stroke="#2a8f50" stroke-width="1" opacity="0.5"/>
+    <circle cx="100" cy="80" r="60" fill="#051a0f" opacity="0.7"/>
+    <circle cx="100" cy="80" r="58" fill="none" stroke="#1a6b3a" stroke-width="0.5" opacity="0.6"/>
+    <line x1="100" y1="26" x2="100" y2="134" stroke="#2a8f50" stroke-width="0.5" opacity="0.4"/>
+    <line x1="46"  y1="80" x2="154" y2="80"  stroke="#2a8f50" stroke-width="0.5" opacity="0.4"/>
+    <text x="100" y="72" font-family="Georgia,serif" font-size="38" font-weight="bold"
+          fill="url(#goldText)" text-anchor="middle" filter="url(#textshadow)">!</text>
+    <rect x="93" y="90" width="14" height="4" rx="2" fill="#2a8f50"/>
+    <text x="100" y="128" font-family="'Special Elite',cursive" font-size="8"
+          fill="#2a8f50" text-anchor="middle" letter-spacing="3" opacity="0.8">ACTIVISMO · VERDAD</text>
+    <line x1="210" y1="55" x2="255" y2="55" stroke="#2a8f50" stroke-width="1" opacity="0.7"/>
+    <line x1="210" y1="57" x2="255" y2="57" stroke="#2a8f50" stroke-width="0.3" opacity="0.4"/>
+    <line x1="790" y1="55" x2="835" y2="55" stroke="#2a8f50" stroke-width="1" opacity="0.7"/>
+    <line x1="790" y1="57" x2="835" y2="57" stroke="#2a8f50" stroke-width="0.3" opacity="0.4"/>
+    <text x="525" y="72" font-family="'IM Fell English',Georgia,serif" font-size="46"
+          font-weight="bold" fill="url(#goldText)" text-anchor="middle"
+          filter="url(#textshadow)" font-style="italic" letter-spacing="2">nestle.exposed</text>
+    <text x="525" y="92" font-family="'Special Elite',cursive" font-size="11"
+          fill="#2a8f50" text-anchor="middle" letter-spacing="6" opacity="0.75">&#10022; &#10022; &#10022;</text>
+    <text x="525" y="112" font-family="'Special Elite',cursive" font-size="13"
+          fill="#f0f7ff" text-anchor="middle" letter-spacing="3" opacity="0.9">BLOG DE ACTIVISMO E INFORMACIÓN</text>
+    <text x="525" y="132" font-family="'Courier Prime',monospace" font-size="10"
+          fill="#2a8f50" text-anchor="middle" letter-spacing="1" opacity="0.7" font-style="italic">"El conocimiento es el primer paso hacia la justicia"</text>
+    <rect x="920" y="20" width="110" height="120" rx="2" fill="none" stroke="#2a8f50" stroke-width="1.5" opacity="0.6"/>
+    <rect x="924" y="24" width="102" height="112" rx="1" fill="#051a0f" opacity="0.5"/>
+    <text x="975" y="58" font-family="Georgia,serif" font-size="30" fill="#2a8f50" text-anchor="middle" opacity="0.8">N</text>
+    <line x1="940" y1="68" x2="1010" y2="68" stroke="#2a8f50" stroke-width="0.5" opacity="0.5"/>
+    <text x="975" y="82" font-family="'Special Elite',cursive" font-size="7.5" fill="#f0f7ff" text-anchor="middle" letter-spacing="1" opacity="0.8">NESTLE S.A.</text>
+    <text x="975" y="94" font-family="'Special Elite',cursive" font-size="7" fill="#f0f7ff" text-anchor="middle" letter-spacing="0.5" opacity="0.6">VEVEY · SUIZA</text>
+    <line x1="940" y1="100" x2="1010" y2="100" stroke="#2a8f50" stroke-width="0.5" opacity="0.5"/>
+    <text x="975" y="116" font-family="'Courier Prime',monospace" font-size="8" fill="#2a8f50" text-anchor="middle" opacity="0.7">1866 — HOY</text>
+    <g opacity="0.4" fill="#e8f4f0">
+      <circle cx="920" cy="30" r="3"/><circle cx="920" cy="42" r="3"/><circle cx="920" cy="54" r="3"/>
+      <circle cx="920" cy="66" r="3"/><circle cx="920" cy="78" r="3"/><circle cx="920" cy="90" r="3"/>
+      <circle cx="920" cy="102" r="3"/><circle cx="920" cy="114" r="3"/><circle cx="920" cy="126" r="3"/>
+      <circle cx="1030" cy="30" r="3"/><circle cx="1030" cy="42" r="3"/><circle cx="1030" cy="54" r="3"/>
+      <circle cx="1030" cy="66" r="3"/><circle cx="1030" cy="78" r="3"/><circle cx="1030" cy="90" r="3"/>
+      <circle cx="1030" cy="102" r="3"/><circle cx="1030" cy="114" r="3"/><circle cx="1030" cy="126" r="3"/>
+      <circle cx="930" cy="20" r="3"/><circle cx="942" cy="20" r="3"/><circle cx="954" cy="20" r="3"/>
+      <circle cx="966" cy="20" r="3"/><circle cx="978" cy="20" r="3"/><circle cx="990" cy="20" r="3"/>
+      <circle cx="1002" cy="20" r="3"/><circle cx="1014" cy="20" r="3"/><circle cx="1026" cy="20" r="3"/>
+      <circle cx="930" cy="140" r="3"/><circle cx="942" cy="140" r="3"/><circle cx="954" cy="140" r="3"/>
+      <circle cx="966" cy="140" r="3"/><circle cx="978" cy="140" r="3"/><circle cx="990" cy="140" r="3"/>
+      <circle cx="1002" cy="140" r="3"/><circle cx="1014" cy="140" r="3"/><circle cx="1026" cy="140" r="3"/>
+    </g>
+    <line x1="170" y1="15" x2="170" y2="145" stroke="#1a6b3a" stroke-width="0.4" opacity="0.2"/>
+    <line x1="905" y1="15" x2="905" y2="145" stroke="#1a6b3a" stroke-width="0.4" opacity="0.2"/>
+    <rect x="0"    y="0"   width="12" height="12" fill="#2a8f50" opacity="0.6"/>
+    <rect x="1038" y="0"   width="12" height="12" fill="#2a8f50" opacity="0.6"/>
+    <rect x="0"    y="148" width="12" height="12" fill="#2a8f50" opacity="0.6"/>
+    <rect x="1038" y="148" width="12" height="12" fill="#2a8f50" opacity="0.6"/>
+  </svg>
+</div>
+
+<div class="topnav">
+  <a href="index.html">Inicio</a> &#10022;
+  <a href="#">Explorar</a> &#10022;
+  <a href="#">Blog</a> &#10022;
+  <a href="#">Boletines</a> &#10022;
+  <a href="#">Foro</a> &#10022;
+  <a href="#">Grupos</a> &#10022;
+  <a href="fuentes.html" class="nav-fuentes">&#10022; Fuentes de Informacion &#10022;</a> &#10022;
+  <a href="#">Acerca de</a>
+</div>
+
+<div class="main-wrapper">
+
+  <aside class="sidebar-left">
+
+    <div class="profile-card">
+      <div class="profile-name">&#10022; nestle.exposed &#10022;</div>
+      <div class="profile-avatar">
+        <img src="images/Nestle-Logо.png" alt="Nestlé Logo" class="profile-img"/>
+        <div class="avatar-overlay">!</div>
+      </div>
+      <div class="profile-quote">"El agua no es un derecho humano" — Peter Brabeck, ex-CEO de Nestlé</div>
+      <div class="mood-bar"><a href="#">Ver mi: Blog | Temas del Foro</a></div>
+    </div>
+
+    <div class="box contact-box">
+      <div class="box-title">Contactar &#10022; nestle.exposed</div>
+      <div class="contact-grid">
+        <div class="contact-item">Enviar Mensaje</div>
+        <div class="contact-item">Agregar a Favs</div>
+        <div class="contact-item">Compartir</div>
+        <div class="contact-item">Reportar</div>
+      </div>
+    </div>
+
+    <div class="box url-box">
+      <div class="box-title">URL del Blog</div>
+      <div class="url-text">nestleexposed.blogspot.com</div>
+    </div>
+
+    <div class="box interests-box">
+      <div class="box-title">&#10022; nestle.exposed &#10022; Intereses</div>
+      <div class="section-label">General</div>
+      <div class="interests-tags">
+        <span class="tag">activismo</span>
+        <span class="tag">derechos del agua</span>
+        <span class="tag">ética corporativa</span>
+        <span class="tag">trabajo infantil</span>
+        <span class="tag">boicot</span>
+        <span class="tag">consumo consciente</span>
+        <span class="tag">justicia social</span>
+        <span class="tag">medioambiente</span>
+      </div>
+    </div>
+
+    <div class="box comments-box">
+      <div class="box-title">Comentarios Recientes</div>
+      <div class="empty-comments">— sin comentarios aún —</div>
+    </div>
+
+  </aside>
+
+  <main class="center-content">
+
+    <div class="entries-header">
+      &#10022; nestle.exposed &#10022; Últimas Entradas del Blog &nbsp;[<a href="#">Ver Blog</a>]
+    </div>
+
+    <div class="blog-entry featured">
+      <div class="entry-title">La Historia Que Nestlé No Quiere Que Leas</div>
+      <div class="entry-date">15 de mayo, 2025 — por nestle.exposed</div>
+      <div class="entry-body">
+        Nestlé es la empresa de alimentos más grande del mundo, con ingresos superiores a los <strong>90 mil millones de dólares anuales</strong>. Pero detrás de esa figura se esconden décadas de controversias, abusos y prácticas que han dañado comunidades enteras alrededor del globo. Este blog existe para documentarlas.
+        <br/><br/>
+        Desde el escándalo del agua hasta el trabajo infantil en la cadena del cacao, pasando por la comercialización agresiva de fórmula láctea en países en vías de desarrollo: <em>Nestlé tiene mucho que responder</em>.
+      </div>
+      <a href="#" class="read-more">leer más &rarr;</a>
+    </div>
+
+    <div class="blog-entry">
+      <div class="entry-title">El Agua Como Mercancía: Cómo Nestlé Extrae el Agua de Comunidades Pobres</div>
+      <div class="entry-date">3 de abril, 2025 — por nestle.exposed</div>
+      <div class="entry-body">
+        En 2005, el entonces CEO de Nestlé, Peter Brabeck-Letmathe, afirmó en un documental que el agua <strong>no debería ser un derecho humano</strong>, sino un bien que tiene un precio de mercado. Aunque luego intentó matizar sus palabras, la práctica habla por sí sola.
+        <br/><br/>
+        En Michigan, EE.UU., Nestlé extrajo millones de galones de agua por apenas $200 al año en permisos, mientras comunidades vecinas sufrían escasez. En Pakistán, en pleno desastre de inundaciones, vendió agua embotellada. En países latinoamericanos, negoció permisos de extracción por décadas con gobiernos corruptos.
+        <br/><br/>
+        Las marcas implicadas incluyen: <strong>Poland Spring, Perrier, S.Pellegrino, Vittel, Nestlé Pure Life</strong>.
+      </div>
+      <a href="#" class="read-more">leer más &rarr;</a>
+    </div>
+
+    <div class="blog-entry">
+      <div class="entry-title">El Escándalo de la Fórmula Láctea: Bebés que Murieron por Ganancias</div>
+      <div class="entry-date">20 de marzo, 2025 — por nestle.exposed</div>
+      <div class="entry-body">
+        En los años 70, Nestlé fue objeto de uno de los boicots de consumidores más grandes de la historia. La empresa comercializaba agresivamente su fórmula infantil en países pobres de África y Asia, donde el agua contaminada hacía su uso mortal.
+        <br/><br/>
+        Repartían muestras gratuitas a madres en hospitales, interrumpiendo la lactancia materna, y luego cuando la leche del bebé se secaba, las familias se veían obligadas a comprar fórmula que no podían pagar ni preparar con seguridad. Los bebés morían de diarrea y desnutrición.
+        <br/><br/>
+        El boicot internacional duró años. La OMS creó el Código Internacional de Comercialización de Sucedáneos de la Leche Materna directamente por este caso. Organizaciones de salud documentaron que <em>Nestlé aún viola ese código hoy en día</em>.
+      </div>
+      <a href="#" class="read-more">leer más &rarr;</a>
+    </div>
+
+    <div class="blog-entry">
+      <div class="entry-title">Chocolate con Sangre: Trabajo Infantil en la Cadena del Cacao</div>
+      <div class="entry-date">5 de febrero, 2025 — por nestle.exposed</div>
+      <div class="entry-body">
+        En el año 2001, Nestlé firmó el Protocolo Harkin-Engel, comprometiéndose a eliminar las peores formas de trabajo infantil en las plantaciones de cacao de Costa de Marfil y Ghana para 2005. Ese plazo se extendió a 2008, luego a 2010, luego a 2020. Nunca se cumplió.
+        <br/><br/>
+        Investigaciones independientes revelan que <strong>más de 1.5 millones de niños</strong> trabajan en condiciones peligrosas en las plantaciones de cacao de África Occidental. Nestlé, junto a Mars y Hershey, sigue siendo demandada por víctimas de trabajo forzado.
+        <br/><br/>
+        En 2021, la Corte Suprema de EE.UU. bloqueó una demanda colectiva de ex niños esclavizados contra Nestlé y Cargill, pero la mancha moral permanece. Cada tableta de KitKat, Crunch o Butterfinger tiene este pasado.
+      </div>
+      <a href="#" class="read-more">leer más &rarr;</a>
+    </div>
+
+    <div class="blog-entry">
+      <div class="entry-title">Deforestación y Aceite de Palma: Nestlé contra los Bosques del Mundo</div>
+      <div class="entry-date">10 de enero, 2025 — por nestle.exposed</div>
+      <div class="entry-body">
+        En 2010, Greenpeace lanzó una campaña viral contra Nestlé por comprar aceite de palma a Sinar Mas, una empresa indonesa responsable de la destrucción masiva de bosques tropicales y hábitats de orangutanes. El video parodiaba el anuncio de KitKat y se volvió viral con millones de vistas.
+        <br/><br/>
+        Aunque Nestlé reaccionó y cambió de proveedor, investigaciones posteriores muestran que la empresa sigue vinculada a cadenas de suministro que implican deforestación, pesca no sostenible y violaciones a los derechos de comunidades indígenas.
+      </div>
+      <a href="#" class="read-more">leer más &rarr;</a>
+    </div>
+
+  </main>
+
+  <aside class="sidebar-right">
+
+    <div class="box blurbs-box">
+      <div class="box-title">&#10022; nestle.exposed &#10022; Blurbs</div>
+      <div class="about-label">Acerca de este blog:</div>
+      <div class="about-text">
+        Este es un blog de <strong>activismo e información crítica</strong> sobre las prácticas corporativas de Nestlé S.A. No somos empleados, accionistas ni voceros de ninguna empresa. Toda la información publicada aquí está basada en fuentes periodísticas, documentos legales y reportes de organizaciones de derechos humanos.
+        <br/><br/>
+        Creemos en el <strong>consumo consciente</strong> y el poder del boicot como herramienta ciudadana. Compartir este blog es un acto político.
+      </div>
+    </div>
+
+    <div class="box whoami-box">
+      <div class="whosection-title">— QUIENES SOMOS —</div>
+      <div class="about-text">
+        Somos grupo de estudiantes preocupados por el poder desmedido de las multinacionales sobre los recursos naturales y los derechos humanos.
+        <br/><br/>
+        No tenemos agenda política partidista. Nuestro único fin es <em>documentar, difundir y concientizar</em>.
+        <br/><br/>
+        colectivo digital · investigación independiente · sin fines de lucro
+        <br/><br/>
+        <strong>Principales temas que cubrimos:</strong><br/>
+        &rarr; Derechos del agua<br/>
+        &rarr; Trabajo infantil<br/>
+        &rarr; Marketing engañoso<br/>
+        &rarr; Daño ambiental<br/>
+        &rarr; Responsabilidad corporativa
+      </div>
+    </div>
+
+    <div class="box facts-box">
+      <div class="box-title">Datos Rápidos</div>
+      <div class="fact-item"><span class="fact-bullet">*</span><span>Ingresos 2023: <strong>+90 mil millones USD</strong></span></div>
+      <div class="fact-item"><span class="fact-bullet">*</span><span><strong>447 fábricas</strong> en 189 países</span></div>
+      <div class="fact-item"><span class="fact-bullet">*</span><span>Comprometida a eliminar trabajo infantil desde <strong>2001</strong> (sin lograrlo)</span></div>
+      <div class="fact-item"><span class="fact-bullet">*</span><span>Opera <strong>32 marcas de agua</strong> embotellada</span></div>
+      <div class="fact-item"><span class="fact-bullet">*</span><span>Ha sido demandada en <strong>más de 12 países</strong></span></div>
+    </div>
+
+    <div class="box boycott-box">
+      <div class="box-title">Marcas a Boicotear</div>
+      <div class="boycott-list">
+        <span>KitKat</span> · <span>Nescafé</span> · <span>Milo</span> · <span>Maggi</span> · <span>Nestea</span> · <span>Häagen-Dazs</span> · <span>Poland Spring</span> · <span>Perrier</span> · <span>S.Pellegrino</span> · <span>Butterfinger</span> · <span>Crunch</span> · <span>Purina</span> · <span>Fancy Feast</span> · <span>Gerber</span> · <span>Hot Pockets</span>
+      </div>
+    </div>
+
+    <div class="box sources-shortcut-box">
+      <div class="box-title">Referencias y Fuentes</div>
+      <div class="about-text">
+        Toda la información de este blog está documentada. Consulta la página de <a href="fuentes.html"><strong>Fuentes de Información</strong></a> para ver las <strong>18 referencias</strong> organizadas por tema: OMS, decisiones judiciales, reportajes y ONGs.
+      </div>
+    </div>
+
+  </aside>
+
+</div>
+
+<div class="footer">
+  <span>nestle.exposed</span> — Blog de Activismo Independiente — 2025
+  <br/>
+  <small>Toda la información publicada es de dominio público y fuentes verificadas. No representamos a ninguna entidad política ni corporativa.</small>
+</div>
+
+</body>
+</html>
